@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Linda Marie Creations</title>
+    <meta
+      name="description"
+      content="Custom creations by Linda Marie including apparel, tumblers, badge reels, and gift sets."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;700;800&family=Inter:wght@400;500;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header" id="top">
+      <div class="container nav-wrap">
+        <a class="brand" href="#top">Linda Marie Creations</a>
+        <button
+          class="menu-toggle"
+          id="menuToggle"
+          aria-expanded="false"
+          aria-controls="siteNav"
+          aria-label="Toggle navigation"
+        >
+          ☰
+        </button>
+        <nav class="site-nav" id="siteNav" aria-label="Primary navigation">
+          <a href="#top">Home</a>
+          <a href="#shop">Shop</a>
+          <a href="#about">About</a>
+          <a href="#testimonials">Testimonials</a>
+          <a href="#contact">Contact</a>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero section-card" aria-labelledby="heroTitle">
+        <div class="container hero-grid">
+          <div>
+            <p class="eyebrow">@mzdivia_creations</p>
+            <h1 id="heroTitle">Custom Creations Since 2011</h1>
+            <p class="hero-copy">
+              Apparel, tumblers, badge reels, and keepsake gifts made with care
+              by Linda Marie.
+            </p>
+            <a class="button" href="#shop" id="shopCta">Scroll To Shop</a>
+          </div>
+          <div class="hero-art" aria-hidden="true"></div>
+        </div>
+      </section>
+
+      <section class="section" id="shop" aria-labelledby="shopHeading">
+        <div class="container">
+          <div class="section-head">
+            <h2 id="shopHeading">Shop</h2>
+          </div>
+          <div class="product-grid" id="productGrid"></div>
+        </div>
+      </section>
+
+      <section class="section" id="about" aria-labelledby="aboutHeading">
+        <div class="container about-grid">
+          <div class="about-photo" aria-hidden="true"></div>
+          <div>
+            <h2 id="aboutHeading">About</h2>
+            <p id="aboutText">
+              Linda Marie creates personalized pieces for game day pride,
+              milestone moments, and everyday style. Every item is handcrafted
+              in small runs for quality and detail.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="testimonials" aria-labelledby="testimonialHeading">
+        <div class="container">
+          <div class="section-head">
+            <h2 id="testimonialHeading">Testimonials</h2>
+          </div>
+          <div class="testimonial-grid" id="testimonialGrid"></div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer section-card" id="contact">
+      <div class="container footer-grid">
+        <div>
+          <h2>Contact Linda Marie</h2>
+          <p>Send a message for custom orders, team bundles, and event gifts.</p>
+        </div>
+        <div class="contact-list">
+          <p><strong>Facebook:</strong> MzDivia</p>
+          <p><strong>Instagram:</strong> @mzdivia_creations</p>
+          <p><strong>Service:</strong> Custom apparel and accessories</p>
+        </div>
+      </div>
+    </footer>
+
+    <a class="back-to-top" href="#top" aria-label="Back to top">Home ↑</a>
+    <script src="script.js"></script>
+  </body>
+</html>
